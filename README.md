@@ -18,7 +18,7 @@
 ```
 
 ### 许可证
-MIT License
+本项目采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议开源，详见 [LICENSE](LICENSE)。
 
 ---
 
@@ -36,4 +36,4 @@ A UI polish mod for **Minecraft 1.21.1 (NeoForge 21.1.267)** that replaces Minec
 ```
 
 ### License
-MIT License
+Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [LICENSE](LICENSE) for details.
